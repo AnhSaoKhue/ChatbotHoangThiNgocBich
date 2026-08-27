@@ -1,0 +1,6 @@
+{
+  "name": "Trợ lý ảo Tư vấn Giáo viên - Tiểu học Tân Dĩnh",
+  "description": "Trợ lý ảo Quản trị Nhà trường & Tư vấn Giáo viên cho Hiệu trưởng Hoàng Thị Ngọc Bích - Trường Tiểu học Tân Dĩnh, tỉnh Bắc Ninh. Hỗ trợ tư vấn tâm lý, phương pháp giảng dạy GDPT 2018, kiểm tra đánh giá theo TT27, ứng xử phụ huynh và tháo gỡ mâu thuẫn đồng nghiệp với giọng nói phát thanh viên miền Bắc và sao lưu dashboard.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,105 @@
+@import "tailwindcss";
+
+@layer base {
+  body {
+    font-family: "Times New Roman", Times, "Liberation Serif", serif;
+    font-size: 13pt;
+    line-height: 1.6;
+    background-color: #F4F6F9;
+    color: #1e293b;
+  }
+}
+
+.font-times {
+  font-family: "Times New Roman", Times, "Liberation Serif", serif;
+}
+
+.administrative-blue {
+  background-color: #003366;
+}
+
+.text-administrative-blue {
+  color: #003366;
+}
+
+.border-administrative-blue {
+  border-color: #003366;
+}
+
+.chat-bubble-admin {
+  background-color: #E1E8F0;
+  border-radius: 14px 14px 14px 2px;
+  border: 1px solid #BDC7D3;
+}
+
+.chat-bubble-bot {
+  background-color: #003366;
+  color: #FFFFFF;
+  border-radius: 14px 14px 2px 14px;
+  border: 1px solid #002244;
+}
+
+.sidebar-item:hover {
+  background-color: rgba(0, 51, 102, 0.08);
+  border-left: 4px solid #003366;
+}
+
+@keyframes marquee-slow {
+  0% { transform: translateX(100%); }
+  100% { transform: translateX(-100%); }
+}
+
+.animate-marquee-slow {
+  display: inline-block;
+  white-space: nowrap;
+  animation: marquee-slow 30s linear infinite;
+}
+
+.animate-marquee-slow:hover {
+  animation-play-state: paused;
+}
+
+@keyframes float-flower {
+  0% {
+    transform: translateY(-20px) rotate(0deg) scale(0.8);
+    opacity: 1;
+  }
+  100% {
+    transform: translateY(105vh) rotate(360deg) scale(1.1);
+    opacity: 0;
+  }
+}
+
+.animate-falling-item {
+  position: fixed;
+  pointer-events: none;
+  z-index: 9999;
+  animation: float-flower linear forwards;
+}
+
+@media print {
+  body {
+    background: white !important;
+    color: black !important;
+    font-size: 13pt !important;
+    line-height: 1.5 !important;
+  }
+  .no-print {
+    display: none !important;
+  }
+  .print-only {
+    display: block !important;
+  }
+  .admin-page {
+    margin: 20mm 15mm 20mm 30mm;
+  }
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
